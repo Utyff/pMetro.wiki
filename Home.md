@@ -1,7 +1,8 @@
 **Краткое описание:**
 
 Метро - навигатор, строит кратчайший маршрут, расчитывает время в пути. Отображает схемы станций. Больше ста городов всего мира.
-https://play.google.com/store/apps/details?id=com.utyf.pmetro
+
+[Google Play](https://play.google.com/store/apps/details?id=com.utyf.pmetro)
 
 **Описание:**
 
